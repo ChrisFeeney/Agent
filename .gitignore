@@ -10,3 +10,4 @@ wheels/
 .venv
 .venv
 .python-version
+gemini_api.env
