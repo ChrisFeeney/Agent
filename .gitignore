@@ -11,3 +11,5 @@ wheels/
 .venv
 .python-version
 gemini_api.env
+mv calculator/lorem.txt
+mv calculator/pkg/morelorem.txt
